@@ -1,0 +1,9 @@
+# compiled C++ binary (rebuild with: make)
+imx296_view
+*.o
+# capture outputs
+captures/*
+!captures/.gitkeep
+# python
+__pycache__/
+*.pyc
