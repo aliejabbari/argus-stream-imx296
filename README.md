@@ -2,7 +2,7 @@
 
 Sony **IMX296** mono global-shutter sensor on the Orin Nano Developer Kit, over MIPI CSI.
 Native resolution **1456×1088**, 10-bit, up to 60 fps (Python app 30 fps, C++ app 60 fps). Image is
-**grayscale** (mono sensor) — this is correct, not a bug.
+**grayscale** (mono sensor).
 
 This folder contains the viewer/logger apps and this guide. The kernel driver and device
 tree are already installed into the system (see **§6 What's installed**).
